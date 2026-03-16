@@ -1,11 +1,10 @@
-import { Link } from "expo-router";
 import { StyleSheet, Text, View } from "react-native";
 
 export default function Index() {
   return (
-    <View style={styles.container}>
-      <Text>Edit src/app/index.tsx to edit this screen.</Text>
-      <Link href={"/about"}>Go to about screen</Link>
+    <View className="bg-slate-900 flex-1 items-center justify-center">
+      <Text className="text-red-500 font-bold">Edit src/app/index.tsx to edit this screen.</Text>
+      
     </View>
   );
 }
